@@ -1,0 +1,18 @@
+{
+  "RASAEC_1-1": {
+    "strategy": "contract",
+    "params": {}
+  },
+  "RASAEC_1-2": {
+    "strategy": "exploration",
+    "params": {}
+  },
+  "RASAEC_2-1": {
+    "strategy": "mining",
+    "params": {}
+  },
+  "RASAEC_2-2": {
+    "strategy": "exploration",
+    "params": {}
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "RASAEC_1": {
+    "ships": {
+      "RASAEC_1-1": {
+        "strategy": "MiningStrategy",
+        "waypoint": "X1-BQ26-CZ5A",
+        "status": "IN_ORBIT",
+        "cargo_pct": 0.45,
+        "fuel_pct": 0.91,
+        "cycles": 0
+      },
+      "RASAEC_1-2": {
+        "strategy": "MiningStrategy",
+        "waypoint": "X1-BQ26-CZ5A",
+        "status": "IN_ORBIT",
+        "cargo_pct": 0.0,
+        "fuel_pct": 0.0,
+        "cycles": 0
+      }
+    },
+    "last_updated": "2026-04-04T15:57:47.793890+00:00"
+  }
+}
